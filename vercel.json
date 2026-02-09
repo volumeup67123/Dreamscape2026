@@ -3,9 +3,5 @@
     "api/**/*.js": {
       "maxDuration": 60
     }
-  },
-  "env": {
-    "GEMINI_API_KEY": "@gemini-api-key",
-    "REFERENCE_IMAGE_URL": "@reference-image-url"
   }
 }
