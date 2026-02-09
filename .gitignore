@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vercel
+
+# Environment variables (IMPORTANT: Never commit API keys!)
+.env
+.env.local
+.env.production
+
+# Internal documentation (not for judges)
+HACKATHON_DEPLOYMENT.md
+QUICK_DEPLOY.md
+DEPLOYMENT_CHECKLIST.md
+QUICK_START.md
+API_SETUP.md
+DEPLOYMENT.md
+TESTING_GUIDE.md
+PROJECT_STATUS.md

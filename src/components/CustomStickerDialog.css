@@ -1,0 +1,240 @@
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease;
+}
+
+.dialog-content {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.3s ease;
+  overflow: hidden;
+}
+
+.dialog-header {
+  padding: 20px 24px;
+  background: #F5E6D3;
+  color: #8B4513;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dialog-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 300;
+  font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+  letter-spacing: 0.5px;
+  font-style: italic;
+}
+
+.dialog-close-btn {
+  background: none;
+  border: none;
+  color: #8B4513;
+  font-size: 1.8rem;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.dialog-close-btn:hover {
+  background: rgba(139, 69, 19, 0.1);
+}
+
+.dialog-body {
+  padding: 24px;
+}
+
+.dialog-message {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 14px 16px;
+  background: #faf8f5;
+  border-radius: 8px;
+  border-left: 3px solid #d4a574;
+}
+
+.message-icon {
+  font-size: 1.3rem;
+}
+
+.dialog-message p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 400;
+  font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+}
+
+.dialog-input {
+  width: 100%;
+  min-height: 100px;
+  padding: 14px;
+  border: 2px solid #e0d5c7;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+  resize: vertical;
+  transition: border-color 0.2s;
+  background: #fafafa;
+}
+
+.dialog-input:focus {
+  outline: none;
+  border-color: #c9915d;
+  background: white;
+}
+
+.dialog-input:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #fff5f5;
+  border-left: 3px solid #d4a574;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.error-icon {
+  font-size: 1.2rem;
+}
+
+.error-message p {
+  margin: 0;
+  color: #8B4513;
+  font-size: 0.9rem;
+  font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+}
+
+.generating-status {
+  margin-top: 20px;
+  text-align: center;
+  padding: 20px;
+  background: #faf8f5;
+  border-radius: 8px;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 16px;
+  border: 3px solid #e0d5c7;
+  border-top-color: #c9915d;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.generating-status p {
+  margin: 8px 0;
+  color: #333;
+  font-weight: 400;
+  font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+}
+
+.generating-hint {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: normal !important;
+}
+
+.dialog-footer {
+  padding: 16px 24px;
+  background: #fafafa;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.dialog-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.dialog-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dialog-btn-cancel {
+  background: transparent;
+  color: #666;
+  border: 2px solid #e0d5c7;
+}
+
+.dialog-btn-cancel:hover:not(:disabled) {
+  background: #f5f5f5;
+}
+
+.dialog-btn-generate {
+  background: #8B4513;
+  color: white;
+  border: 2px solid #8B4513;
+}
+
+.dialog-btn-generate:hover:not(:disabled) {
+  background: #6d3410;
+  border-color: #6d3410;
+  transform: translateY(-1px);
+}
+
+.dialog-btn-generate:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
