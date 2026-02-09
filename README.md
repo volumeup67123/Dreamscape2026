@@ -1,6 +1,8 @@
-# 🎯 New Year Resolution Tracker
+# 🌟 Dreamscape
 
-A beautiful New Year resolution tracking app with AI-generated personalized stickers.
+**New Year Resolution Tracker with AI-Generated Stickers**
+
+A beautiful web app that helps you visualize and track your New Year resolutions with personalized AI-generated stickers. Turn your dreams into reality with Dreamscape.
 
 ## ✨ Features
 
@@ -141,7 +143,7 @@ MIT License
 
 ## 👨‍💻 Author
 
-[Your Name] - Hackathon 2026
+**Dreamscape Team** - Hackathon 2026
 
 ---
 

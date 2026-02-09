@@ -1,7 +1,8 @@
 {
-  "name": "new-year-list",
+  "name": "dreamscape",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "New Year Resolution Tracker with AI-Generated Stickers",
   "type": "module",
   "scripts": {
     "dev": "vite",
