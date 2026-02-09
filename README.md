@@ -15,7 +15,7 @@ A beautiful web app that helps you visualize and track your New Year resolutions
 
 ## 🚀 Live Demo
 
-**Live Demo**: [https://new-year-resolution-tracker.vercel.app](https://new-year-resolution-tracker.vercel.app)
+**Live Demo**: https://dreamscape2026-afnt.vercel.app/
 
 ## 🛠️ Tech Stack
 
